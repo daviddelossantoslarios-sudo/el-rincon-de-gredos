@@ -1,0 +1,412 @@
+/* =========================================================
+   El Rincón de Gredos — hoja de estilos base
+   Tokens de identidad: ver Brand_Book.md
+   Enfoque: mobile-first (estilos base = móvil, luego min-width)
+   ========================================================= */
+
+:root {
+  --color-primary: #243B4E; /* Azul Pizarra — texto, estructura */
+  --color-bg:      #F3ECDF; /* Crema Piedra — fondo */
+  --color-nature:  #465C48; /* Verde Gredos — acentos secundarios */
+  --color-cta:     #B4633A; /* Terracota — botón de reserva */
+  --color-wood:    #A9824F; /* Ocre/Roble — detalles, hover */
+  --color-neutral: #8C877D; /* Gris Granito — texto secundario */
+  --color-surface: #FFFFFF;
+
+  --font-heading: 'Fraunces', serif;
+  --font-body: 'Karla', sans-serif;
+
+  --radius: 4px;
+  --max-width: 1180px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-primary);
+  background: var(--color-bg);
+  line-height: 1.6;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: inherit; }
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  margin: 0 0 0.5em;
+  line-height: 1.2;
+}
+
+h1 { font-size: 2rem; }
+h2 { font-size: 1.6rem; }
+h3 { font-size: 1.2rem; }
+
+.eyebrow {
+  font-family: var(--font-heading);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+  color: var(--color-nature);
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.section {
+  padding: 3rem 0;
+}
+
+.section--alt {
+  background: var(--color-surface);
+}
+
+/* ---------- Botones ---------- */
+.btn {
+  display: inline-block;
+  padding: 0.85rem 1.5rem;
+  border-radius: var(--radius);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+  border: 2px solid transparent;
+  transition: opacity 0.2s ease;
+}
+
+.btn:hover { opacity: 0.85; }
+
+.btn--cta {
+  background: var(--color-cta);
+  color: #fff;
+}
+
+.btn--outline {
+  background: transparent;
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.btn--whatsapp {
+  background: var(--color-nature);
+  color: #fff;
+}
+
+.btn-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+/* ---------- Header / navegación ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--color-bg);
+  border-bottom: 1px solid rgba(36, 59, 78, 0.12);
+}
+
+.site-header__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.25rem;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.site-header__logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-decoration: none;
+  color: var(--color-primary);
+}
+
+.site-header__logo img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.nav-toggle {
+  background: none;
+  border: none;
+  font-size: 1.75rem;
+  line-height: 1;
+  color: var(--color-primary);
+  cursor: pointer;
+}
+
+.site-nav {
+  display: none;
+  flex-direction: column;
+  gap: 0;
+  border-top: 1px solid rgba(36, 59, 78, 0.12);
+}
+
+.site-nav.is-open { display: flex; }
+
+.site-nav a {
+  display: block;
+  padding: 0.9rem 1.25rem;
+  text-decoration: none;
+  font-family: var(--font-heading);
+  border-bottom: 1px solid rgba(36, 59, 78, 0.08);
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--color-cta);
+}
+
+/* ---------- Hero / portada ---------- */
+.hero {
+  position: relative;
+  min-height: 70vh;
+  display: flex;
+  align-items: flex-end;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(36,59,78,0.15) 0%, rgba(36,59,78,0.75) 100%);
+}
+
+.hero__content {
+  position: relative;
+  z-index: 1;
+  padding: 2rem 1.25rem 2.5rem;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  width: 100%;
+}
+
+.hero__content .eyebrow { color: #E7DCC8; }
+
+.hero h1 {
+  color: #fff;
+  font-size: 2.1rem;
+  max-width: 20ch;
+}
+
+.hero p {
+  max-width: 48ch;
+  font-size: 1.05rem;
+}
+
+.page-hero {
+  min-height: 40vh;
+}
+
+/* ---------- Tarjetas ---------- */
+.grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr;
+}
+
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(36,59,78,0.12);
+}
+
+.card__body {
+  padding: 1.25rem;
+}
+
+.card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.75rem 0;
+  font-size: 0.85rem;
+  color: var(--color-neutral);
+}
+
+.card__meta span {
+  background: var(--color-bg);
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+}
+
+/* ---------- Galería ---------- */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+}
+
+.gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius);
+}
+
+/* ---------- Formulario ---------- */
+.form-field {
+  margin-bottom: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+label {
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+}
+
+input, textarea {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  padding: 0.75rem;
+  border: 1px solid var(--color-neutral);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: var(--color-primary);
+}
+
+input:focus, textarea:focus {
+  outline: 2px solid var(--color-cta);
+  outline-offset: 1px;
+}
+
+.map-embed {
+  border: 0;
+  width: 100%;
+  height: 320px;
+  border-radius: var(--radius);
+}
+
+/* ---------- Reseñas ---------- */
+.testimonial {
+  border-left: 3px solid var(--color-wood);
+  padding-left: 1rem;
+  font-style: italic;
+}
+
+.testimonial__author {
+  display: block;
+  margin-top: 0.5rem;
+  font-style: normal;
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  color: var(--color-nature);
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background: var(--color-primary);
+  color: #EFE7D8;
+  padding: 2.5rem 0 1.5rem;
+  margin-top: 3rem;
+}
+
+.site-footer a {
+  color: #EFE7D8;
+  text-decoration: none;
+}
+
+.site-footer__grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr;
+  margin-bottom: 2rem;
+}
+
+.site-footer__legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.85rem;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  padding-top: 1rem;
+}
+
+/* ---------- WhatsApp flotante ---------- */
+.whatsapp-float {
+  position: fixed;
+  bottom: 1.25rem;
+  right: 1.25rem;
+  z-index: 60;
+  background: var(--color-nature);
+  color: #fff;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+}
+
+/* =========================================================
+   Breakpoints — tablet (>=600px) y escritorio (>=900px)
+   ========================================================= */
+@media (min-width: 600px) {
+  .grid--rooms,
+  .site-footer__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .btn-row {
+    flex-direction: row;
+  }
+
+  h1 { font-size: 2.6rem; }
+}
+
+@media (min-width: 900px) {
+  .nav-toggle { display: none; }
+
+  .site-nav {
+    display: flex !important;
+    flex-direction: row;
+    border-top: none;
+  }
+
+  .site-nav a {
+    border-bottom: none;
+    padding: 0.5rem 1rem;
+  }
+
+  .grid--rooms {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .grid--experiences {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .site-footer__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .hero h1 { font-size: 3.2rem; }
+}

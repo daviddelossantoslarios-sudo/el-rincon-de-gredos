@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Habitaciones — El Rincón de Gredos</title>
+<meta name="description" content="Las 6 habitaciones de la Casa Rural El Rincón de Gredos, en Navaluenga, Ávila.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="Imagenes/logo_seal.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="site-header__bar">
+    <a href="index.html" class="site-header__logo">
+      <img src="Imagenes/logo_seal.png" alt="">
+      El Rincón de Gredos
+    </a>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">&#9776;</button>
+    <nav class="site-nav">
+      <a href="index.html">Inicio</a>
+      <a href="habitaciones.html" aria-current="page">Habitaciones</a>
+      <a href="galeria.html">Galería</a>
+      <a href="entorno.html">El Entorno</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero page-hero" style="background-image:url('Imagenes/habitacion_02.png');">
+    <div class="hero__content">
+      <p class="eyebrow">Alojamiento</p>
+      <h1>6 habitaciones, cada una con su propio rincón</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p>Todas las habitaciones conservan la piedra y la madera originales de la casa, con camas cómodas, ropa de cama de calidad y vistas a la sierra o al valle. La reserva y el pago se completan en Booking o Airbnb.</p>
+
+      <!--
+        NOTA: solo hay fotografía real de 3 de las 6 habitaciones
+        (habitacion_01, 02, 03). Las 3 restantes reutilizan estas
+        fotos como placeholder hasta contar con reportaje propio.
+      -->
+
+      <div class="grid grid--rooms" style="margin-top:2rem;">
+
+        <div class="card">
+          <img src="Imagenes/habitacion_01.png" alt="Habitación Robledal, con balcón y vistas a la sierra">
+          <div class="card__body">
+            <h3>Habitación Robledal</h3>
+            <p>Cama doble, balcón privado con vistas a las cumbres de Gredos.</p>
+            <div class="card__meta">
+              <span>2 personas</span>
+              <span>Balcón</span>
+              <span>Vistas a la sierra</span>
+            </div>
+            <a href="#" class="btn btn--cta" target="_blank" rel="noopener">Reservar en Booking</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="Imagenes/habitacion_02.png" alt="Habitación Cascada, con chimenea y bañera de hidromasaje">
+          <div class="card__body">
+            <h3>Habitación Cascada</h3>
+            <p>Chimenea de leña y bañera de hidromasaje frente a la ventana.</p>
+            <div class="card__meta">
+              <span>2 personas</span>
+              <span>Chimenea</span>
+              <span>Bañera de hidromasaje</span>
+            </div>
+            <a href="#" class="btn btn--cta" target="_blank" rel="noopener">Reservar en Booking</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="Imagenes/habitacion_03.png" alt="Habitación Encina, doble con dos camas">
+          <div class="card__body">
+            <h3>Habitación Encina</h3>
+            <p>Dos camas individuales, ideal para amigos o hermanos.</p>
+            <div class="card__meta">
+              <span>2 personas</span>
+              <span>Camas separadas</span>
+            </div>
+            <a href="#" class="btn btn--cta" target="_blank" rel="noopener">Reservar en Booking</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="Imagenes/habitacion_01.png" alt="Habitación Piedra — foto pendiente">
+          <div class="card__body">
+            <h3>Habitación Piedra</h3>
+            <p>Pared de piedra vista original de la casa, muy luminosa.</p>
+            <div class="card__meta">
+              <span>2 personas</span>
+              <span>Foto pendiente</span>
+            </div>
+            <a href="#" class="btn btn--cta" target="_blank" rel="noopener">Reservar en Booking</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="Imagenes/habitacion_02.png" alt="Habitación Brezo — foto pendiente">
+          <div class="card__body">
+            <h3>Habitación Brezo</h3>
+            <p>La más tranquila de la casa, orientada al jardín trasero.</p>
+            <div class="card__meta">
+              <span>2 personas</span>
+              <span>Foto pendiente</span>
+            </div>
+            <a href="#" class="btn btn--cta" target="_blank" rel="noopener">Reservar en Booking</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="Imagenes/habitacion_03.png" alt="Habitación Cumbre — foto pendiente">
+          <div class="card__body">
+            <h3>Habitación Cumbre</h3>
+            <p>La más alta de la casa, con las mejores vistas al amanecer.</p>
+            <div class="card__meta">
+              <span>2-3 personas</span>
+              <span>Foto pendiente</span>
+            </div>
+            <a href="#" class="btn btn--cta" target="_blank" rel="noopener">Reservar en Booking</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div>
+        <a href="index.html" class="site-header__logo" style="color:#EFE7D8;">
+          <img src="Imagenes/logo_seal.png" alt="">
+          El Rincón de Gredos
+        </a>
+        <p>Casa rural en Navaluenga, Sierra de Gredos (Ávila).</p>
+      </div>
+      <div>
+        <h3 style="color:#EFE7D8;">Contacto</h3>
+        <p><a href="https://wa.me/34600000000" target="_blank" rel="noopener">WhatsApp: +34 600 000 000</a></p>
+        <p><a href="mailto:hola@elrincondegredos.example">hola@elrincondegredos.example</a></p>
+      </div>
+      <div>
+        <h3 style="color:#EFE7D8;">Reserva</h3>
+        <p><a href="#" target="_blank" rel="noopener">Ver en Booking.com</a></p>
+        <p><a href="#" target="_blank" rel="noopener">Ver en Airbnb</a></p>
+      </div>
+    </div>
+    <div class="site-footer__legal">
+      <span>&copy; 2026 El Rincón de Gredos</span>
+      <a href="aviso-legal.html">Aviso legal</a>
+      <a href="privacidad.html">Privacidad</a>
+      <a href="cookies.html">Cookies</a>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/34600000000" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">&#9990;</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>

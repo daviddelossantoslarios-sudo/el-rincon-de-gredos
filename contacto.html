@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto — El Rincón de Gredos</title>
+<meta name="description" content="Contacta con Laura en El Rincón de Gredos, Navaluenga (Ávila), por WhatsApp o formulario.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="Imagenes/logo_seal.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="site-header__bar">
+    <a href="index.html" class="site-header__logo">
+      <img src="Imagenes/logo_seal.png" alt="">
+      El Rincón de Gredos
+    </a>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">&#9776;</button>
+    <nav class="site-nav">
+      <a href="index.html">Inicio</a>
+      <a href="habitaciones.html">Habitaciones</a>
+      <a href="galeria.html">Galería</a>
+      <a href="entorno.html">El Entorno</a>
+      <a href="contacto.html" aria-current="page">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero page-hero" style="background-image:url('Imagenes/entorno.png');">
+    <div class="hero__content">
+      <p class="eyebrow">Hablemos</p>
+      <h1>Escríbeme y te cuento qué habitación se ajusta mejor a lo que buscas</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center;">
+      <img src="Imagenes/avatar_laura.png" alt="Laura, propietaria de El Rincón de Gredos"
+        style="width:120px; height:120px; object-fit:cover; border-radius:50%; flex-shrink:0;">
+      <div style="flex:1; min-width:240px;">
+        <p class="eyebrow">La forma más rápida</p>
+        <h2>WhatsApp</h2>
+        <p>Para disponibilidad, precios o cualquier duda, escríbeme directamente. Suelo contestar el mismo día.</p>
+        <div class="btn-row">
+          <!-- TODO: sustituir por el número real de Laura -->
+          <a href="https://wa.me/34600000000" class="btn btn--whatsapp" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <p class="eyebrow">O si prefieres</p>
+      <h2>Formulario de contacto</h2>
+      <!--
+        Formulario de estructura únicamente: aún no está conectado
+        a ningún servicio de envío (ver PRD.md, sección 6).
+      -->
+      <form class="contact-form" style="max-width:480px;">
+        <div class="form-field">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-field">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--cta">Enviar mensaje</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">Cómo llegar</p>
+      <h2>Navaluenga, Ávila</h2>
+      <iframe class="map-embed" loading="lazy"
+        src="https://www.google.com/maps?q=Navaluenga,%20%C3%81vila,%20Espa%C3%B1a&output=embed"
+        title="Mapa de ubicación de El Rincón de Gredos en Navaluenga, Ávila"></iframe>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div>
+        <a href="index.html" class="site-header__logo" style="color:#EFE7D8;">
+          <img src="Imagenes/logo_seal.png" alt="">
+          El Rincón de Gredos
+        </a>
+        <p>Casa rural en Navaluenga, Sierra de Gredos (Ávila).</p>
+      </div>
+      <div>
+        <h3 style="color:#EFE7D8;">Contacto</h3>
+        <p><a href="https://wa.me/34600000000" target="_blank" rel="noopener">WhatsApp: +34 600 000 000</a></p>
+        <p><a href="mailto:hola@elrincondegredos.example">hola@elrincondegredos.example</a></p>
+      </div>
+      <div>
+        <h3 style="color:#EFE7D8;">Reserva</h3>
+        <p><a href="#" target="_blank" rel="noopener">Ver en Booking.com</a></p>
+        <p><a href="#" target="_blank" rel="noopener">Ver en Airbnb</a></p>
+      </div>
+    </div>
+    <div class="site-footer__legal">
+      <span>&copy; 2026 El Rincón de Gredos</span>
+      <a href="aviso-legal.html">Aviso legal</a>
+      <a href="privacidad.html">Privacidad</a>
+      <a href="cookies.html">Cookies</a>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/34600000000" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">&#9990;</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
